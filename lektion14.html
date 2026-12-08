@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lektion 14 – Kursangebote</title>
+<meta name="theme-color" content="#f5c400">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="num" href="index.html">14</a><h1>Die Teilnahme ist auf eigene Gefahr.<br><small style="font-size:12px;opacity:.75">Interaktives Arbeitsbuch · eigene Übungen nach der Struktur von Lektion 14</small></h1><a class="home" href="index.html" title="Alle Lektionen">☰</a></header>
+<nav id="nav">
+  <button data-s="basis" class="on">Basistraining</button>
+  <button data-s="schreiben">Training: Schreiben</button>
+  <button data-s="aus">Training: Aussprache</button>
+  <button data-s="test">Test</button>
+  <button data-s="wort">Lernwortschatz</button>
+</nav>
+<main>
+  <section class="sec on" id="basis"><h2 class="part">BASISTRAINING</h2></section>
+  <section class="sec" id="schreiben"><h2 class="part">TRAINING: SCHREIBEN</h2></section>
+  <section class="sec" id="aus"><h2 class="part">TRAINING: AUSSPRACHE <small style="font-size:14px;font-style:italic">Vokale „a“, „ä“, „e“</small></h2></section>
+  <section class="sec" id="test"><h2 class="part">TEST</h2></section>
+  <section class="sec" id="wort"><h2 class="part">LERNWORTSCHATZ</h2></section>
+</main>
+<footer>Eigene Übungstexte zum Lernen mit dem Arbeitsbuch. Keine Inhalte aus dem Buch kopiert. Fortschritt wird lokal auf diesem Gerät gespeichert.</footer>
+<script>window.LESSON='l14';</script>
+<script src="app.js"></script>
+<script>
+/* ---- BASISTRAINING ---- */
+gapEx('basis',{id:'b1',n:1,kb:'KB 3',lab:'Wörter',title:'Schreiben Sie die Wörter richtig.',
+ text:`<div class="adbox"><h4>A&nbsp; Smartphone-Kurs</h4>
+[[Grundlagen*]] <span class="cue">(genGrundla)</span> (1) des Smartphones für [[Senioren]] <span class="cue">(orenSeni)</span> (2)<br>
+• die [[aktuellen]] <span class="cue">(tuellenak)</span> (3) Apps kennenlernen<br>
+• kostenlose [[Software]] <span class="cue">(wareSoft)</span> (4) finden<br>
+• Urlaubsfotos [[hochladen]] <span class="cue">(ladenhoch)</span> (5) und Musik [[herunterladen]] <span class="cue">(ladenrunterhe)</span> (6)<br>
+Keine Vorkenntnisse [[notwendig]] <span class="cue">(wendignot)</span> (7).</div>
+<div class="adbox"><h4>B&nbsp; Sicher im Netz einkaufen</h4>
+Online-Shopping bietet viele [[Möglichkeiten]] <span class="cue">(keitenMöglich)</span> (1), aber es gibt auch [[Gefahren]] <span class="cue">(renGefah)</span> (2). In unserem Vortrag zeigen wir Ihnen, wie Sie sicher bezahlen.</div>
+<div class="adbox"><h4>C&nbsp; Überzeugend präsentieren</h4>
+Sie möchten bei Präsentationen einen guten [[Eindruck]] <span class="cue">(druckEin)</span> (1) machen? Ein ruhiger [[Atem]] <span class="cue">(temA)</span> (2) und eine klare [[Stimme]] <span class="cue">(mmeSti)</span> (3) helfen dabei. Wir üben auch, wie man aktiv [[zuhört]] <span class="cue">(hörtzu)</span> (4). [[Entdecken]] <span class="cue">(deckenEnt)</span> (5) Sie Ihre Stärken!</div>
+<div class="adbox"><h4>D&nbsp; Upcycling-Werkstatt</h4>
+Aus alten T-Shirts und Stoff[[resten]] <span class="cue">(tenres)</span> (1) nähen Sie neue Taschen. Sie brauchen nur eine [[Schere]] <span class="cue">(reSche)</span> (2), eine [[Nadel]] <span class="cue">(delNa)</span> (3) und viel [[Fantasie]] <span class="cue">(tasieFan)</span> (4). Ein besonderes [[Talent]] <span class="cue">(lentTa)</span> (5) ist nicht nötig.</div>`});
+
+selEx('basis',{id:'b2',n:2,kb:'KB 3',lab:'Lesen',title:'Wählen Sie aus 1 passende Kurse für die Personen aus.<br><span style="font-weight:normal">Für zwei Personen gibt es keinen Kurs. In diesem Fall notieren Sie X.</span>',opts:['A','B','C','D','X'],items:[
+ {l:'a',p:'Mia näht gern und hat immer neue Ideen für Kleidung.',a:'D',ex:true},
+ {l:'b',p:'Herr Brandt (72) hat ein neues Handy bekommen. Er weiß nicht, wie man Apps installiert.',a:'A'},
+ {l:'c',p:'Sara kauft viel im Internet. Sie hat Angst, dass jemand ihre Kreditkartendaten stiehlt.',a:'B'},
+ {l:'d',p:'Tom möchte endlich Gitarre spielen lernen.',a:'X'},
+ {l:'e',p:'Frau Yilmaz muss im Job oft vor Kunden sprechen und ist dabei immer sehr nervös.',a:'C'},
+ {l:'f',p:'Lukas möchte lernen, wie man eine eigene Website programmiert.',a:'X'}]});
+
+gridEx('basis',{id:'b3',n:3,kb:'KB 3',lab:'Wörter',title:'Ergänzen Sie und vergleichen Sie. Hilfe finden Sie in den Texten in 1.',
+ head:['Deutsch','Englisch','Meine Sprache oder andere Sprachen'],
+ rows:[{l:'a',a:'das Talent',g:'talent',ex:true},{l:'b',a:'die Fantasie§Fantasie',g:'fantasy'},{l:'c',a:'die Software§Software',g:'software'},{l:'d',a:'hochladen',g:'to upload'},{l:'e',a:'herunterladen',g:'to download'}]});
+
+bankEx('basis',{id:'b4a',n:4,kb:'KB 3',lab:'Strukturen · Entdecken',noL:true,title:'Das schmelzende Eis<br><span style="font-weight:normal"><b>a</b>&nbsp; Ordnen Sie zu.</span>',
+ words:['geschmolzene','backende','schmelzende','gebackene','schreibende','geschriebene','reparierende','reparierte'],
+ text:`<div class="scenes four">
+<div class="scene"><b>1</b><div class="e">🍦☀️</div>das [[1:schmelzende*]] Eis</div>
+<div class="scene"><b>2</b><div class="e">💧🥄</div>das [[2:geschmolzene]] Eis</div>
+<div class="scene"><b>3</b><div class="e">👨‍🍳🔥</div>der [[3:backende]] Vater</div>
+<div class="scene"><b>4</b><div class="e">🎂</div>der [[4:gebackene]] Kuchen</div>
+<div class="scene"><b>5</b><div class="e">👩‍🎓✍️</div>die [[5:schreibende]] Studentin</div>
+<div class="scene"><b>6</b><div class="e">✉️</div>der [[6:geschriebene]] Brief</div>
+<div class="scene"><b>7</b><div class="e">🧑‍🔧🔧</div>der [[7:reparierende]] Mechaniker</div>
+<div class="scene"><b>8</b><div class="e">🚲✅</div>das [[8:reparierte]] Fahrrad</div></div>`});
+
+pairsEx('basis',{id:'b4b',n:'',lab:'Grammatik',title:'<b>b</b>&nbsp; Was verwendet man wann? Kreuzen Sie an.',items:[
+ {l:'',q:'Etwas passiert gerade.',o:['Partizip Präsens <i>(schmelzend)</i>','Partizip Perfekt <i>(geschmolzen)</i>'],a:0},
+ {l:'',q:'Etwas ist passiert. / Etwas wurde gemacht.',o:['Partizip Präsens <i>(schmelzend)</i>','Partizip Perfekt <i>(geschmolzen)</i>'],a:1}]});
+
+chooseEx('basis',{id:'b5',n:5,kb:'KB 3',lab:'Strukturen',noL:true,title:'Chaos in der Sprachschule: Partizip Präsens oder Partizip Perfekt?<br><span style="font-weight:normal">Was ist richtig? Markieren Sie.</span>',
+ text:`<div class="item"><span class="l">a</span><span>Im Kursraum steht nur ein [[a:funktionierter/funktionierender:1*]] Laptop.</span></div>
+<div class="item"><span class="l">b</span><span>Der Lehrer sucht die [[b:korrigierten/korrigierenden:0]] Hausaufgaben.</span></div>
+<div class="item"><span class="l">c</span><span>Vor der Tür stehen viele [[c:gewartete/wartende:1]] Teilnehmer.</span></div>
+<div class="item"><span class="l">d</span><span>Eine [[d:weinende/geweinte:0]] Studentin hat ihr Handy verloren.</span></div>`});
+
+gapEx('basis',{id:'b6',n:6,kb:'KB 3',lab:'Wiederholung · Strukturen',box:true,title:'Ergänzen Sie die Adjektivendungen.',
+ text:`<h4>Der [[perfekt|e*]] (a) Kindergeburtstag</h4>
+Sie möchten Ihrem Kind einen [[unvergesslich|en]] (b) Tag schenken? In unserem Kurs lernen Sie, wie man ein [[lustig|es]] (c) Fest organisiert. Ein [[bunt|er]] (d) Tisch und [[lecker|e]] (e) Snacks sind wichtig, aber noch wichtiger sind [[spannend|e]] (f) Spiele. Wir zeigen Ihnen auch, wie man einen selbst [[gebacken|en]] (g) Kuchen dekoriert oder eine [[einfach|e]] (h) Piñata bastelt. Mit einer [[schön|en]] (i) Einladung beginnt der Spaß schon vor der Party. Ihre [[klein|en]] (j) Gäste werden begeistert sein!`});
+
+gapEx('basis',{id:'b7',n:7,kb:'KB 3',lab:'Strukturen',box:true,title:'Partizip Präsens oder Partizip Perfekt? Ergänzen Sie in der richtigen Form.',
+ text:`Liebe Frau Petersen,<br>
+vielen Dank, dass Sie am Dienstag meinen Fotokurs für Anfänger übernehmen. Hier ein paar Informationen: Die [[angemeldeten*]] <span class="cue">(anmelden)</span> (a) Teilnehmer stehen auf der Liste im Kursraum. Bitte rufen Sie die [[fehlenden]] <span class="cue">(fehlen)</span> (b) Teilnehmer kurz an. Die [[ausgedruckten]] <span class="cue">(ausdrucken)</span> (c) Fotos der letzten Stunde liegen in der blauen Mappe. Bitte bringen Sie den [[geliehenen]] <span class="cue">(leihen)</span> (d) Fotoapparat am Ende wieder ins Büro. Für die [[kommende]] <span class="cue">(kommen)</span> (e) Stunde habe ich schon ein Thema vorbereitet: Fotografieren bei [[untergehender]] <span class="cue">(untergehen)</span> (f) Sonne.<br>
+Herzliche Grüße<br>Jana Brück`});
+
+bankEx('basis',{id:'b8',n:8,kb:'KB 5',lab:'Kommunikation',title:'Ordnen Sie zu.',
+ words:['Sie brauchen','Sie interessieren','haben Sie die Möglichkeit','sind für alle','Vorkenntnisse notwendig','lernen Sie','Sie möchten','praktisch üben'],
+ text:`<div class="adbox" style="line-height:2.1">[[a:Sie interessieren*]] sich für Fotografie? [[b:Sie möchten]] endlich bessere Urlaubsbilder machen? [[c:Sie brauchen]] Tipps für Ihre Handykamera? Dann sind Sie bei uns richtig! In unseren Abendkursen [[d:haben Sie die Möglichkeit]], mit Profis zu arbeiten. Die Kurse [[e:sind für alle]], die neugierig sind. Es sind keine [[f:Vorkenntnisse notwendig]].<br><b style="font-family:Arial">Neu im Programm!</b><br>Handy-Fotokurs für Senioren: Hier [[g:lernen Sie]] Schritt für Schritt, wie man Fotos an die Familie schickt. In kleinen Gruppen können Sie viel [[h:praktisch üben]].</div>`});
+
+/* ---- TRAINING: SCHREIBEN ---- */
+pairsEx('schreiben',{id:'s1a',n:1,title:'Sich in einer (halb-)formellen E-Mail entschuldigen und Gründe nennen<br><span style="font-weight:normal"><b>a</b>&nbsp; Lesen Sie die Situation und dann die Sätze 1–4. Welcher Satz ist für die Situation passender und höflicher? Kreuzen Sie an.</span>',
+ intro:'Sie haben am Donnerstag einen Termin bei Ihrer Steuerberaterin Frau Albers. Sie kennen sie schon seit ein paar Jahren. Am Donnerstag ist aber Ihr Sohn krank und Sie müssen zu Hause bleiben. Deshalb schreiben Sie Frau Albers eine halbformelle E-Mail.',
+ items:[{l:'1',o:['Liebe Frau Albers,','Hi Frau Albers!'],a:0,ex:true},
+ {l:'2',o:['Donnerstag geht nicht, mein Kind ist krank.','leider kann ich am Donnerstag nicht zu unserem Termin kommen, weil mein Sohn krank ist und ich ihn betreuen muss. Das tut mir sehr leid.'],a:1},
+ {l:'3',o:['Wäre es möglich, einen neuen Termin zu vereinbaren? Würde Ihnen vielleicht die nächste Woche passen?','Wir machen den Termin dann nächste Woche.'],a:0},
+ {l:'4',o:['Ciao','Viele Grüße'],a:1}],
+ tipp:'Bevor Sie eine E-Mail oder einen Brief auf Deutsch schreiben: Überlegen Sie, wer die Person ist. Kennen Sie sie gut, ein bisschen oder gar nicht? Davon hängen Anrede und Gruß ab. In halbformellen und formellen Texten verwenden Sie „Sie“ und höfliche Formen (z. B. <i>könnten, würde, wäre</i>). Und: Wer einen Termin absagt oder verschiebt, nennt immer auch einen Grund.'});
+
+writeTask('schreiben',{id:'s1b',n:'',title:'<b>b</b>&nbsp; Schreiben Sie eine E-Mail. Vergessen Sie nicht die Anrede und die Grußformel am Schluss.',
+ task:'Sie besuchen einen Deutschkurs. In der nächsten Woche sollen Sie dort eine Präsentation halten. An diesem Tag können Sie aber nicht zum Kurs kommen und möchten Ihre Präsentation verschieben. Schreiben Sie Ihrem Kursleiter, Herrn Wagner. Entschuldigen Sie sich höflich, erklären Sie, warum Sie nicht kommen können, und schlagen Sie einen neuen Termin für die Präsentation vor.',
+ start:'Lieber Herr Wagner,\n\n',
+ check:['Anrede passt (halbformell)','Ich entschuldige mich höflich','Ich nenne einen Grund','Ich schlage einen neuen Termin vor','Grußformel und Name am Schluss','Sie-Form im ganzen Text'],
+ model:'Lieber Herr Wagner,\n\nleider kann ich nächsten Dienstag nicht zum Kurs kommen. Meine Firma schickt mich nämlich für zwei Tage zu einem Kunden nach Brüssel. Deshalb kann ich meine Präsentation an diesem Tag leider nicht halten. Bitte entschuldigen Sie.\n\nWäre es möglich, die Präsentation zu verschieben? Ich könnte sie gern am Donnerstag oder in der Woche danach halten. Würde Ihnen einer dieser Termine passen?\n\nVielen Dank für Ihr Verständnis.\n\nViele Grüße\nGabriel Frasson'});
+
+/* ---- AUSSPRACHE ---- */
+const A1=`[[Ä]]rgern Sie sich über l[[a]]ngweilige [[A]]bende? Dann m[[e]]lden Sie sich j[[e]]tzt an! Wir bieten B[[a]]steln, M[[a]]len, T[[a]]nzen und vieles m[[e]]hr. Im Kurs „G[[ä]]rtnern auf dem B[[a]]lkon“ l[[e]]rnen Sie, wie Pfl[[a]]nzen schn[[e]]ll w[[a]]chsen. Bitte bringen Sie eine Sch[[e]]re und H[[a]]ndschuhe für die H[[ä]]nde mit. Die T[[e]]ilnahme ist kost[[e]]nlos.`;
+gapEx('aus',{id:'a1',n:1,title:'Ergänzen Sie „a“, „ä“ oder „e“.',text:A1});
+pairsEx('aus',{id:'a2',n:2,title:'Hören Sie und vergleichen Sie in 1. Achten Sie besonders auf „a“, „ä“ und „e“. Was ist richtig? Kreuzen Sie an. Sprechen Sie dann den Text aus 1.',
+ intro:'<button class="btn main" id="a2play">▶ Text hören</button> <button class="btn" id="a2slow">Langsamer</button>',
+ items:[{l:'',q:'<span class="hint">REGEL</span>',o:['Die Vokale „a“ und „ä“ klingen oft gleich.','Die Vokale „ä“ und „e“ klingen oft gleich.'],a:1}]});
+{const full=A1.replace(/\[\[([^\]]+)\]\]/g,'$1');$('#a2play').onclick=()=>speak(full,.9);$('#a2slow').onclick=()=>speak(full,.7);}
+
+/* ---- TEST ---- */
+bankEx('test',{id:'t1',n:1,lab:'Wörter',points:8,title:'Herbstkurse: Es gibt noch freie Plätze! Ordnen Sie zu.',
+ words:['Atem','Kunst','Schere','Bewegung','Software','Voraussetzung','Bildung','Senioren','Talent'],
+ text:`<div class="adbox" style="line-height:2.1"><b style="font-family:Arial">[[a:Kunst*]] &amp; Kultur</b><br>Collagen aus alten Zeitschriften: Ein besonderes [[b:Talent]] brauchen Sie nicht. Bitte eine [[c:Schere]] und Kleber mitbringen.<br>
+<b style="font-family:Arial">Gesundheit &amp; [[d:Bewegung]]</b><br>Yoga am Morgen: Wir üben, ruhig und tief zu atmen – der [[e:Atem]] ist der Schlüssel zur Entspannung. [[f:Voraussetzung]]: bequeme Kleidung und eine Matte.<br>
+<b style="font-family:Arial">Berufliche [[g:Bildung]] &amp; Computer</b><br>Speziell für [[h:Senioren]]: Wir zeigen Ihnen, welche kostenlose [[i:Software]] für Videoanrufe mit der Familie gut ist.</div>`},sc('t1'));
+
+gapEx('test',{id:'t2',n:2,lab:'Strukturen',points:7,box:true,title:'Was hast du am Wochenende gemacht? Ergänzen Sie in der richtigen Form.',
+ text:`Am Wochenende habe ich an einem [[faszinierenden*]] <span class="cue">(faszinieren)</span> (a) Fotoworkshop teilgenommen. Zuerst haben wir ein paar [[gelungene]] <span class="cue">(gelingen)</span> (b) Fotos von Profis angeschaut. Dann sind wir bei [[untergehender]] <span class="cue">(untergehen)</span> (c) Sonne durch die Altstadt gelaufen und haben fotografiert. Meine [[ausgewählten]] <span class="cue">(auswählen)</span> (d) Bilder hat der Kursleiter am Ende allen gezeigt. Am Sonntag war ich noch in einem Kochkurs. Wir haben [[gefüllte]] <span class="cue">(füllen)</span> (e) Paprika gemacht, und dazu gab es frisch [[gebackenes]] <span class="cue">(backen)</span> (f) Brot. Das [[kochende]] <span class="cue">(kochen)</span> (g) Wasser ist fast übergelaufen, aber sonst hat alles geklappt. Kommst du am [[kommenden]] <span class="cue">(kommen)</span> (h) Samstag mit zum nächsten Kurs?`},sc('t2'));
+
+gapEx('test',{id:'t3',n:3,lab:'Kommunikation',points:6,title:'Kreativ-Workshops: Ergänzen Sie.',
+ text:`[[M|öchten]] (a) Sie in Ihrer Freizeit kreativ sein? [[Int|eressieren]] (b) Sie sich für Kunst und Design? Unsere Workshops [[s|ind]] (c) für alle, die gern Neues ausprobieren. Im Kurs „Malen mit Acryl“ [[l|ernen]] (d) Sie verschiedene Techniken kennen. Außerdem haben Sie die [[M|öglichkeit]] (e), Ihre Bilder in einer kleinen Ausstellung zu zeigen. Für den Kurs sind keine [[V|orkenntnisse]] (f) notwendig.`},sc('t3'));
+scoreBox([['Wörter','t1',4,6,'🔴 0–4 · 🟡 5–6 · 🟢 7–8'],['Strukturen','t2',3,5,'🔴 0–3 · 🟡 4–5 · 🟢 6–7'],['Kommunikation','t3',3,4,'🔴 0–3 · 🟡 4 · 🟢 5–6']]);
+
+/* ---- LERNWORTSCHATZ ---- */
+vocab([['Kursangebote',[['der Atem','breath'],['der Eindruck, ¨-e','impression'],['die Erwachsenenbildung','adult education'],['die Fantasie, -n','imagination'],['die Gefahr, -en','danger, risk'],['der Geschmack, ¨-er','taste'],['das Gewürz, -e','spice'],['die Grundlage, -n','basis, fundamentals'],['die Kultur, -en','culture'],['die Möglichkeit, -en','possibility, opportunity'],['die Nadel, -n','needle'],['der Rest, -e','remnant, leftover'],['die Richtung, -en · Geschmacks-/Stil-/Himmelsrichtung','direction · taste/style/compass direction'],['die Schere, -n','scissors'],['der Senior, -en','senior citizen'],['die Software','software'],['die Stimme, -n','voice'],['das Talent, -e','talent'],['der Teilnehmer, -','participant'],['die Voraussetzung, -en','requirement, prerequisite'],['entdecken, hat entdeckt','to discover'],['laden, du lädst, er lädt, hat geladen · herunter-/hochladen','to load · to download/upload'],['zu·hören, hat zugehört','to listen'],['aktuell','current, up to date'],['notwendig','necessary'],['reich · reich sein an','rich · to be rich in']]],
+ ['Weitere wichtige Wörter',[['rückwärts','backwards'],['staatlich','state, public (run by the state)'],['einig-','some, a few']]]]);
+initNav();
+</script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lektion 13 – Missverständnisse</title>
+<meta name="theme-color" content="#f5c400">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="num" href="index.html">13</a><h1>Aus diesem Grund gab es ein Missverständnis.<br><small style="font-size:12px;opacity:.75">Interaktives Arbeitsbuch · eigene Übungen nach der Struktur von Lektion 13</small></h1><a class="home" href="index.html" title="Alle Lektionen">☰</a></header>
+<nav id="nav">
+  <button data-s="basis" class="on">Basistraining</button>
+  <button data-s="hoeren">Training: Hören</button>
+  <button data-s="aus">Training: Aussprache</button>
+  <button data-s="test">Test</button>
+  <button data-s="wort">Lernwortschatz</button>
+</nav>
+<main>
+  <section class="sec on" id="basis"><h2 class="part">BASISTRAINING</h2></section>
+  <section class="sec" id="hoeren"><h2 class="part">TRAINING: HÖREN</h2></section>
+  <section class="sec" id="aus"><h2 class="part">TRAINING: AUSSPRACHE <small style="font-size:14px;font-style:italic">Zusammenfassung Wortakzent</small></h2></section>
+  <section class="sec" id="test"><h2 class="part">TEST</h2></section>
+  <section class="sec" id="wort"><h2 class="part">LERNWORTSCHATZ</h2></section>
+</main>
+<footer>Eigene Übungstexte zum Lernen mit dem Arbeitsbuch. Keine Inhalte aus dem Buch kopiert. Fortschritt wird lokal auf diesem Gerät gespeichert.</footer>
+<script>window.LESSON='l13';</script>
+<script src="app.js"></script>
+<script>
+/* ---- BASISTRAINING ---- */
+writeEx('basis',{id:'b1',n:1,kb:'KB 3',lab:'Strukturen',title:'Schreiben Sie Sätze.',items:[
+ {l:'a',p:'Mira hat morgen ein Vorstellungsgespräch bei einer Bank.',cue:'(deshalb – heute Abend noch einmal ihre Unterlagen lesen)',ex:'Deshalb liest sie heute Abend noch einmal ihre Unterlagen.'},
+ {l:'b',p:'Sie wohnt erst seit drei Monaten in Graz.',cue:'(darum – den österreichischen Dialekt noch nicht so gut verstehen)',a:['Darum versteht sie den österreichischen Dialekt noch nicht so gut.','Sie versteht darum den österreichischen Dialekt noch nicht so gut.','Darum versteht sie den österreichischen Dialekt noch nicht gut.']},
+ {l:'c',p:'Ihr Mitbewohner Jonas ist Informatiker. Er kennt sich gut mit Computern aus.',cue:'(daher – ihr bei der Online-Bewerbung helfen)',a:['Daher hilft er ihr bei der Online-Bewerbung.','Er hilft ihr daher bei der Online-Bewerbung.','Daher hilft Jonas ihr bei der Online-Bewerbung.']},
+ {l:'d',p:'Gestern ist ihr Laptop abgestürzt. Die Datei mit ihrem Lebenslauf war weg.',cue:'(aus diesem Grund – den Lebenslauf neu schreiben müssen)',a:['Aus diesem Grund musste sie den Lebenslauf neu schreiben.','Aus diesem Grund muss sie den Lebenslauf neu schreiben.','Aus diesem Grund hat sie den Lebenslauf neu schreiben müssen.','Sie musste aus diesem Grund den Lebenslauf neu schreiben.']},
+ {l:'e',p:'Sie will auf keinen Fall zu spät kommen.',cue:'(deswegen – schon um sieben Uhr losfahren)',a:['Deswegen fährt sie schon um sieben Uhr los.','Sie fährt deswegen schon um sieben Uhr los.']}
+]});
+
+writeEx('basis',{id:'b2',n:2,kb:'KB 3',lab:'Strukturen',title:'Markieren Sie die Gründe in 1 und schreiben Sie die Sätze mit <i>nämlich</i>.',items:[
+ {l:'a',p:'Mira liest heute Abend noch einmal ihre Unterlagen.',ex:'Sie hat nämlich morgen ein Vorstellungsgespräch bei einer Bank.'},
+ {l:'b',p:'Mira versteht den Dialekt noch nicht so gut.',pre:['Sie wohnt nämlich'],a:['Sie wohnt nämlich erst seit drei Monaten in Graz.','Sie wohnt nämlich seit drei Monaten in Graz.']},
+ {l:'c',p:'Jonas hilft ihr bei der Online-Bewerbung.',pre:['Er ist nämlich'],a:['Er ist nämlich Informatiker.']},
+ {l:'d',p:'<span class="cue">(→ 1d)</span>',lines:2,a:['Mira musste den Lebenslauf neu schreiben. Ihr Laptop ist nämlich gestern abgestürzt.','Sie musste den Lebenslauf neu schreiben. Ihr Laptop ist nämlich gestern abgestürzt.','Mira musste den Lebenslauf neu schreiben. Ihr Laptop ist gestern nämlich abgestürzt.','Mira musste den Lebenslauf neu schreiben. Gestern ist nämlich ihr Laptop abgestürzt.']},
+ {l:'e',p:'<span class="cue">(→ 1e)</span>',lines:2,a:['Mira fährt schon um sieben Uhr los. Sie will nämlich auf keinen Fall zu spät kommen.','Sie fährt schon um sieben Uhr los. Sie will nämlich auf keinen Fall zu spät kommen.']}
+]});
+
+markEx('basis',{id:'b3',n:3,kb:'KB 3',lab:'Strukturen · Entdecken',title:'Markieren Sie wie im Beispiel, kreuzen Sie dann an und ergänzen Sie die Regel.',items:[
+ {l:'a',s:'Wegen seiner Arbeit lebt Kenji in Leipzig. Er arbeitet als Übersetzer.',t:'Wegen seiner Arbeit',ex:true},
+ {l:'b',s:'Wegen seines Blogs über lustige Sprachfehler schreiben ihm viele Deutschlernende.',t:'Wegen seines Blogs'},
+ {l:'c',s:'Wegen eines seltsamen Wortes in einer E-Mail ruft er eine Leserin an.',t:'Wegen eines seltsamen Wortes'},
+ {l:'d',s:'Wegen der vielen Nebengeräusche versteht er die Leserin am Telefon kaum.',t:'Wegen der vielen Nebengeräusche'}],
+ table:[{c:'#2a7fd4',art:'des',noun:'Blog',end:'s'},{c:'#3aa655',art:'des',noun:'Wort',end:'es'},{c:'#d64040',art:'der',noun:'Arbeit',end:'/',ex:true},{c:'#e8b400',art:'der',noun:'Nebengeräusche',end:'/'}]});
+
+writeEx('basis',{id:'b4',n:4,kb:'KB 3',lab:'Strukturen',title:'Schreiben Sie die Schlagzeilen anders.',items:[
+ {l:'a',p:'Wegen des Stadtfests in Esch bleibt die Hauptstraße am Samstag gesperrt.',ex:'Am Samstag findet das Stadtfest in Esch statt.<br>Daher bleibt die Hauptstraße gesperrt. <span style="color:#555;font-family:Georgia">(daher)</span>'},
+ {l:'b',p:'Wegen eines Streiks fahren morgen keine Busse.',cue:'(deswegen)',lines:2,a:['Morgen gibt es einen Streik. Deswegen fahren keine Busse.','Morgen ist ein Streik. Deswegen fahren keine Busse.','Morgen gibt es einen Streik. Deswegen fahren morgen keine Busse.','Es gibt morgen einen Streik. Deswegen fahren keine Busse.']},
+ {l:'c',p:'Wegen der Bauarbeiten am Bahnhof müssen Reisende mit Verspätungen rechnen.',cue:'(nämlich)',lines:2,a:['Reisende müssen mit Verspätungen rechnen. Am Bahnhof gibt es nämlich Bauarbeiten.','Reisende müssen mit Verspätungen rechnen. Es gibt nämlich Bauarbeiten am Bahnhof.','Reisende müssen mit Verspätungen rechnen. Am Bahnhof wird nämlich gebaut.']},
+ {l:'d',p:'Wegen eines Fehlers in der Software wurden tausende Rechnungen doppelt verschickt.',cue:'(aus diesem Grund)',lines:2,a:['Es gab einen Fehler in der Software. Aus diesem Grund wurden tausende Rechnungen doppelt verschickt.','In der Software gab es einen Fehler. Aus diesem Grund wurden tausende Rechnungen doppelt verschickt.']},
+ {l:'e',p:'Wegen des warmen Winters bleiben viele Skilifte geschlossen.',cue:'(darum)',lines:2,a:['Der Winter ist warm. Darum bleiben viele Skilifte geschlossen.','Der Winter ist sehr warm. Darum bleiben viele Skilifte geschlossen.','Es ist ein warmer Winter. Darum bleiben viele Skilifte geschlossen.']}
+]});
+
+bankEx('basis',{id:'b5',n:5,kb:'KB 5',lab:'Wörter',title:'Ordnen Sie zu. Nicht alle Wörter passen.<br><span style="font-weight:normal">Achten Sie auf Groß- und Kleinschreibung.</span>',
+ words:['abfährt','ankommt','augenblicklich','Beamte','besorgen','böse','Datei','Dialekt','durcheinander','erschrocken','Missverständnis','normalerweise','undeutlich','zunächst'],
+ text:`Letzten Monat wollte ich meinen Bruder vom Bahnhof abholen. Dabei ist mir Folgendes passiert: [[a:Zunächst*]] habe ich auf der Anzeigetafel nachgesehen, wann sein Zug [[b:ankommt]]. Aber dort stand nur „Information folgt“. Die Lautsprecher waren alt und die Stimme klang sehr [[c:undeutlich]]. Also bin ich zum Infoschalter gegangen. Der Mitarbeiter war sehr nett, aber er sprach einen starken [[d:Dialekt]]. Hinter mir warteten viele Leute, die alle [[e:durcheinander]] redeten. Ich habe nur das Wort „Unfall“ verstanden. [[f:Augenblicklich]] habe ich an meinen Bruder gedacht. Ich war total [[g:erschrocken]]. Ich wollte ihn anrufen, aber mein Akku war leer. Ich musste mir schnell ein Ladekabel [[h:besorgen]]. Dann hat mein Bruder angerufen: Alles in Ordnung! Eine Kuh stand auf den Gleisen und der Zug musste warten. Es war also nur ein [[i:Missverständnis]]. [[j:Normalerweise]] bin ich ganz ruhig, aber an diesem Tag war ich wirklich nervös. Zum Glück war mein Bruder nicht [[k:böse]], als er zwei Stunden später ankam. Heute lachen wir oft darüber.`});
+
+bankEx('basis',{id:'b6',n:6,kb:'KB 5',lab:'Kommunikation',title:'Ordnen Sie zu.',
+ words:['Hört mal zu','Heute lachen meine Chefin und ich noch oft','Das war mir so peinlich','Einmal','Ich habe sofort gesehen, dass','ist mir klar geworden'],
+ text:`Ich erzähle euch von meinem größten Missverständnis in Deutschland. [[a:Hört mal zu]]: In meiner ersten Woche im Büro wollte ich besonders freundlich sein. [[b:Einmal*]] habe ich meiner Chefin auf dem Flur „Hallo, wie geht’s dir?“ gesagt. [[c:Ich habe sofort gesehen, dass]] sie überrascht war. Ich wusste aber nicht warum. Erst später [[d:ist mir klar geworden]], dass man die Chefin in vielen Firmen siezt. [[e:Das war mir so peinlich]]! In meinem Land duzen sich im Büro alle. [[f:Heute lachen meine Chefin und ich noch oft]] darüber.`});
+
+speakEx('basis',{id:'b7',n:7,kb:'KB 5',lab:'Sprechen',title:'Kulturelle Missverständnisse',intro:'Machen Sie Notizen und erzählen Sie zu zweit die Geschichte.',
+ scenes:[{l:'a',e:'🏡💬',t:'Nachbar lädt Ana zum Grillfest ein: „Bring was mit!“'},{l:'b',e:'🤔💐',t:'Ana denkt: ein Geschenk? → kauft Blumen'},{l:'c',e:'🥗🥔🍰',t:'Alle anderen bringen Salate und Kuchen'},{l:'d',e:'🍽️😳',t:'Das Buffet: nichts von Ana'},{l:'e',e:'🧑‍🍳💡',t:'Nachbar erklärt: „mitbringen“ = Essen fürs Buffet'},{l:'f',e:'🎂😂',t:'Nächstes Mal: Ana bringt einen riesigen Kuchen'}],
+ model:'Ana wohnt seit einem Monat in Deutschland. Eines Tages lädt ihr Nachbar sie zu einem Grillfest ein und sagt: „Bring doch was mit!“ Ana denkt, dass er ein Geschenk meint. Deshalb kauft sie einen schönen Blumenstrauß. Auf dem Fest sieht sie, dass alle anderen Gäste Salate und Kuchen mitgebracht haben. Auf dem Buffet steht nichts von Ana. Das war ihr so peinlich! Später erklärt der Nachbar: In Deutschland bringt man zu so einer Party oft etwas zu essen für das Buffet mit. Beim nächsten Fest bringt Ana einen riesigen Kuchen mit, und alle lachen über das Missverständnis.'});
+
+riddleEx('basis',{id:'b8',n:8,kb:'KB 6',lab:'Wörter',title:'Lösen Sie das Rätsel und finden Sie das Lösungswort.',solution:'BANK',
+ items:[{l:'a',c:'Es wächst am Baum. / Darauf schreibe ich.',w:'Blatt',h:0},{l:'b',c:'Ich schneide ihn an meinem Finger. / Ich schlage ihn mit dem Hammer in die Wand.',w:'Nagel',h:1},{l:'c',c:'Er kräht am Morgen. / Aus ihm kommt Wasser.',w:'Hahn',h:3},{l:'d',c:'Ein Baum mit Nadeln. / Mit ihm kaue ich.',w:'Kiefer',h:0}],
+ after:'Das Lösungswort ist auch ein Teekesselchen: die Bank (Geld) – die Bank (zum Sitzen).'});
+
+prefixEx('basis',{id:'b9',n:9,kb:'KB 7',lab:'Kommunikation',title:'Ergänzen Sie.',items:[
+ {l:'a',lines:[['■','[[Ent|schuldigung*]], Sie [[spr|echen]] leider sehr [[lei|se]]. Deshalb [[ver|stehe]] ich Sie kaum.'],['●','Oh, Verzeihung. Ich werde [[lau|ter]] sprechen.']]},
+ {l:'b',lines:[['■','Durchsage? Ich [[ke|nne]] das [[W|ort]] nicht. Was [[be|deutet]] das?'],['●','Das ist eine Information, die man am Bahnhof über Lautsprecher hört.']]}
+]});
+
+/* ---- HÖREN ---- */
+pairsEx('hoeren',{id:'h1',n:1,title:'Das Sprachenmuseum Lindenau<br><span style="font-weight:normal">Lesen Sie die Themen und die Aufgaben in 2. Um welche Themen geht es in den Aufgaben? Was ist richtig? Kreuzen Sie an.</span>',items:[
+ {l:'a',o:['Öffnungszeiten des Museums','Inhalt der Ausstellung'],a:1,ex:true},
+ {l:'b',o:['Teile des Rundgangs','Preise für Führungen'],a:0},
+ {l:'c',o:['Anreise zum Museum','Treffpunkt nach der Führung'],a:1},
+ {l:'d',o:['Tipp der Museumsführerin für den Abend','Programm für den nächsten Tag'],a:0}],
+ tipp:'Bei längeren Hörtexten wissen Sie nicht, worauf Sie achten sollen? Lesen Sie vor dem Hören die Aufgaben. Fragen Sie sich: Welches Thema hat jede Aufgabe? Hören Sie dann gezielt auf diese Themen – den Rest dürfen Sie ignorieren.'});
+
+listenEx('hoeren',{id:'h2',n:2,title:'Sie nehmen an einer Führung durch das Sprachenmuseum Lindenau teil. Was ist richtig? Hören Sie und kreuzen Sie an.',
+ script:'Herzlich willkommen im Sprachenmuseum Lindenau! Mein Name ist Petra Holm und ich begleite Sie heute durch unser Haus. Im Erdgeschoss sehen Sie unsere Ausstellung zur Geschichte des Buchdrucks. Die schauen Sie sich bitte später allein an. Wir gehen zuerst in den ersten Stock. Dort ist unsere beliebteste Ausstellung: „Missverständnisse“. Hier geht es um lustige Übersetzungsfehler – auf Speisekarten, in Gebrauchsanweisungen und auf Schildern aus der ganzen Welt. Danach besuchen wir noch den Dialektraum. Dort können Sie hören, wie man in Bayern, in Sachsen oder in der Schweiz spricht. Die anderen Räume schaffen wir heute leider nicht. Nach dem Rundgang treffen wir uns im Museumsshop. Bitte nicht am Eingang warten, denn dort ist es am Nachmittag sehr voll. Und noch ein Tipp für heute Abend: Im Stadttheater läuft das Stück „Verstehen Sie mich?“. Es ist sehr witzig und passt perfekt zu unserem Thema. Ein Restaurant kann ich Ihnen leider nicht empfehlen, ich koche lieber selbst. So, und jetzt nehmen wir den Aufzug in den ersten Stock.',
+ items:[{l:'a',q:'In der Ausstellung „Missverständnisse“ erfahren Sie etwas über …',o:['Dialekte in Deutschland.','lustige Übersetzungsfehler.','die Geschichte des Buchdrucks.'],a:1},
+ {l:'b',q:'Was zeigt die Museumsführerin den Besuchern?',o:['nur das Erdgeschoss','die Ausstellung „Missverständnisse“ und den Dialektraum','alle Räume des Museums'],a:1},
+ {l:'c',q:'Wo treffen sich die Teilnehmer nach dem Rundgang?',o:['am Eingang','im Museumsshop','vor dem Aufzug'],a:1},
+ {l:'d',q:'Die Museumsführerin empfiehlt den Besuchern …',o:['ein Theaterstück.','eine Stadtführung.','ein Restaurant.'],a:0}]});
+
+/* ---- AUSSPRACHE ---- */
+stressEx('aus',{id:'a1',n:1,title:'Hören Sie und markieren Sie die betonte Silbe.',rows:[
+ {l:'a',w:[['der','Na|gel',0],['die','Da|tei',1],['der','Di|a|lekt',2],['die','Bir|ne',0],['','spre|chen',0],['','pein|lich',0],['','bö|se',0],['','lus|tig',0]]},
+ {l:'b',w:[['der','Schal|ter',0],['der','Fahr|kar|ten|schal|ter',0],['das','Amt',0],['das','Stan|des|amt',0],['der','Flug',0],['der','Rück|flug',0]]},
+ {l:'c',w:[['','flie|gen',0],['','ab|flie|gen',0],['','sa|gen',0],['','durch|sa|gen',0],['','fra|gen',0],['','nach|fra|gen',0]]},
+ {l:'d',w:[['','er|schre|cken',1],['','be|sor|gen',1],['','be|deu|ten',1],['','be|mer|ken',1],['','ver|ste|hen',1],['','ent|de|cken',1]]}],
+ rule:'<b>Regeln:</b> Deutsche Wörter: Betonung meist auf der 1. Silbe (a). Viele Fremdwörter: am Ende (Dia<u>lekt</u>, Da<u>tei</u>). Komposita: 1. Teil betont (b). Trennbare Präfixe sind betont (c), untrennbare (be-, er-, ver-, ent-) nicht (d).'});
+
+(function(){const {c,body}=card('aus',{n:2,title:'Hören Sie noch einmal und sprechen Sie nach.'});
+ body.innerHTML='<div style="font-size:14px">Tippen Sie in Aufgabe 1 auf 🔊 – oder hier, um alle Reihen langsam zu hören. Sprechen Sie in den Pausen nach.</div>';
+ const b=el('button','btn','🔊 Alle Reihen abspielen');b.style.marginTop='8px';b.onclick=()=>speak('der Nagel … die Datei … der Dialekt … der Fahrkartenschalter … das Standesamt … abfliegen … durchsagen … nachfragen … erschrecken … bedeuten … verstehen … entdecken',.7);body.appendChild(b)})();
+
+/* ---- TEST ---- */
+bankEx('test',{id:'t1',n:1,noL:true,lab:'Wörter',points:6,title:'Erfahrungen beim Sprachenlernen: Ordnen Sie zu.',
+ words:['durcheinander','Bedeutung','Durchsage','peinlich','Dialekt','deutlich','Missverständnis'],
+ text:`<div class="item"><span class="l">a</span><span>„Bank“ ist ein Ort für Geld. Aber das Wort hat noch eine zweite [[a:Bedeutung*]]: Man kann darauf sitzen.</span></div>
+<div class="item"><span class="l">b</span><span>Im Meeting haben alle [[b:durcheinander]] geredet. Niemand hat dem anderen zugehört.</span></div>
+<div class="item"><span class="l">c</span><span>Ich habe meinen Lehrer mit „du“ angesprochen. Das war mir sehr [[c:peinlich]].</span></div>
+<div class="item"><span class="l">d</span><span>In der Schweiz habe ich den [[d:Dialekt]] am Anfang kaum verstanden.</span></div>
+<div class="item"><span class="l">e</span><span>Er hat „Ja“ gesagt, aber „Nein“ gemeint. So ist es zu einem [[e:Missverständnis]] gekommen.</span></div>
+<div class="item"><span class="l">f</span><span>Bitte sprechen Sie langsam und [[f:deutlich]], dann verstehe ich Sie besser.</span></div>
+<div class="item"><span class="l">g</span><span>Im Zug gab es eine [[g:Durchsage]], aber wegen des Lärms habe ich nichts gehört.</span></div>`},sc('t1'));
+
+chooseEx('test',{id:'t2',n:2,lab:'Strukturen',points:5,title:'Was ist richtig? Markieren Sie.',
+ text:'Ich arbeite seit Januar in Luxemburg, [[a:darum/wegen:0*]] lerne ich jetzt Deutsch und Französisch. Das ist nicht immer leicht. [[b:Deshalb/Wegen:1]] der vielen Sprachen im Büro bin ich abends oft müde. Im Portugiesischen sagt man zu fast allen „você“. Im Deutschen muss ich [[c:wegen/nämlich:1]] immer überlegen: „du“ oder „Sie“? Die Satzstellung ist auch anders, [[d:daher/nämlich:0]] mache ich oft Fehler. [[e:Wegen/Deshalb:0]] meines Akzents fragen mich die Kollegen oft, woher ich komme. Aber alle sind sehr nett. [[f:Nämlich/Daher:1]] gehe ich jeden Tag gern ins Büro.'},sc('t2'));
+
+bankEx('test',{id:'t3',n:3,lab:'Kommunikation',points:6,title:'Missverständnisse: Ordnen Sie zu.',
+ words:['In meiner Muttersprache','Da habe ich verstanden','Wir haben noch lange','Dann haben alle laut','Folgendes ist mir','Das war wirklich'],
+ text:`[[a:Folgendes ist mir]] im Deutschkurs passiert: Wir sollten erzählen, was wir am Wochenende gern machen. Ich wollte sagen: „Ich koche gern in der Küche.“ Aber ich habe gesagt: „Ich koche gern in der Kirche.“ Zuerst waren alle ganz still. [[b:Dann haben alle laut]] gelacht. [[c:Das war wirklich]] peinlich! [[d:Da habe ich verstanden]], dass ich „Küche“ und „Kirche“ verwechselt hatte. [[e:In meiner Muttersprache]] gibt es nämlich kein „ü“. [[f:Wir haben noch lange]] darüber gelacht.`},sc('t3'));
+scoreBox([['Wörter','t1',3,4,'🔴 0–3 · 🟡 4 · 🟢 5–6'],['Strukturen','t2',2,3,'🔴 0–2 · 🟡 3 · 🟢 4–5'],['Kommunikation','t3',3,4,'🔴 0–3 · 🟡 4 · 🟢 5–6']]);
+
+/* ---- LERNWORTSCHATZ ---- */
+vocab([['Sprachliches',[['die Bedeutung, -en','meaning'],['der Dialekt, -e','dialect'],['die Durchsage, -n','announcement (PA)'],['das Missverständnis, -se','misunderstanding'],['folgen, ist gefolgt · einem Gespräch folgen','to follow (a conversation)'],['missverstehen, hat missverstanden','to misunderstand'],['deutlich ↔ undeutlich','clear ↔ unclear'],['durcheinander · durcheinander reden','in a muddle · to talk all at once'],['peinlich','embarrassing']]],
+ ['Gründe und Folgen',[['aus diesem Grund','for this reason'],['deswegen','that’s why'],['wegen (+ Gen.)','because of']]],
+ ['Weitere wichtige Wörter',[['das Amt, ¨-er · das Standesamt, ¨-er','office, authority · registry office'],['der Anwalt, ¨-e · der Rechtsanwalt, ¨-e','lawyer'],['die Bank, ¨-e / -en','bench / bank'],['der Beamte, -n','civil servant'],['der Briefträger, - (CH: Pöstler)','postman'],['die Datei, -en','(computer) file'],['der Flug, ¨-e','flight'],['der Kursleiter, -','course instructor'],['der Nagel, ¨-','nail; fingernail'],['ab·fliegen, ist abgeflogen','to take off, depart'],['beißen, hat gebissen','to bite'],['besorgen, hat besorgt','to get, obtain'],['erschrecken, du erschrickst, er erschrickt, ist erschrocken','to get a fright'],['augenblicklich (A: sofort)','immediately'],['böse','angry; evil']]]]);
+initNav();
+</script>
+</body>
+</html>
